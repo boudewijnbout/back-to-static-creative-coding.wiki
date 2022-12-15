@@ -2,3 +2,12 @@ Op deze wiki pagina staat het proces horend bij mijn opdracht in week 1 van deze
 
 ## Analyseren
 
+Ik begon aan deze opdracht door de opdracht zoals altijd goed door te lezen, zodat ik goed wist wat nou precies de bedoeling was. Hierna begon ik het met het zoeken naar inspiratie op het gebied van micro interactions en gewoon opzoek gaan naar te gek geanimeerde websites waar ik ideeën vandaan kon halen. Toen ik eenmaal inspiratie had gevonden begon ik met het schetsen van een aantal ideeën, zodat ik een visueel beeld kreeg bij mijn ideeën.
+
+Zie hieronder een aantal screenshots van websites die mij inspireerde bij het maken van mijn opdracht:
+
+<img width="600" alt="Scherm­afbeelding 2022-12-15 om 16 45 22" src="https://user-images.githubusercontent.com/45170095/207904930-4516f359-b05d-4396-bead-064376790b3b.png">
+<img width="600" alt="Scherm­afbeelding 2022-12-15 om 16 45 56" src="https://user-images.githubusercontent.com/45170095/207904949-041731ff-9473-4ae9-80f7-2d2961f3a53a.png">
+<img width="600" alt="Scherm­afbeelding 2022-12-15 om 16 46 03" src="https://user-images.githubusercontent.com/45170095/207904956-bbafe259-41a1-4767-a39c-53b76b84d258.png">
+
+## Schetsen
