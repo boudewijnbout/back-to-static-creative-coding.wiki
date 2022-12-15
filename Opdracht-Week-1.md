@@ -43,3 +43,5 @@ Zie hieronder een stukje code die het gewenste effect realiseert:
 </section>
 ```
 
+Deze bovenstaande code zorgt ervoor dat als de detailpagina word ingeladen de afbeelding automatisch word geanimeerd naar de props die ik heb meegegeven. Dit omdat ik van de omliggende div en de afbeelding een `motion` element heb gemaakt, dit is een element vanuit framer motion waarop allerlei verschillende props kunnen worden toegevoegd om elementen te animeren zoals in bovenstaand voorbeeld.
+
