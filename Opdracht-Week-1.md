@@ -11,3 +11,6 @@ Zie hieronder een aantal screenshots van websites die mij inspireerde bij het ma
 <img width="600" alt="Scherm­afbeelding 2022-12-15 om 16 46 03" src="https://user-images.githubusercontent.com/45170095/207904956-bbafe259-41a1-4767-a39c-53b76b84d258.png">
 
 ## Schetsen
+
+<img width="562" alt="Scherm­afbeelding 2022-12-15 om 16 52 22" src="https://user-images.githubusercontent.com/45170095/207906519-e78e469f-edc1-41b1-99f8-a3a4165260cc.png">
+
