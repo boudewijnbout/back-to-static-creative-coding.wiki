@@ -47,5 +47,5 @@ Deze bovenstaande code zorgt ervoor dat als de detailpagina word ingeladen de af
 
 ## Intergereren
 
-Voor het integreren van dit project heb ik het simpel gehouden, zoals in voorgaande sprints door Vercel te gebruiken. Het waren wederom 3 klicks en mijn website stond online en is te bezoeken op: [](https://back-to-static-creative-coding-delta.vercel.app/). 
+Voor het integreren van dit project heb ik het simpel gehouden, zoals in voorgaande sprints door Vercel te gebruiken. Het waren wederom 3 klicks en mijn website stond online en is te bezoeken op: [Live website](https://back-to-static-creative-coding-delta.vercel.app/). 
 
