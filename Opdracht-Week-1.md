@@ -10,7 +10,7 @@ Zie hieronder een aantal screenshots van websites die mij inspireerde bij het ma
 <img width="600" alt="Scherm­afbeelding 2022-12-15 om 16 45 56" src="https://user-images.githubusercontent.com/45170095/207904949-041731ff-9473-4ae9-80f7-2d2961f3a53a.png">
 <img width="600" alt="Scherm­afbeelding 2022-12-15 om 16 46 03" src="https://user-images.githubusercontent.com/45170095/207904956-bbafe259-41a1-4767-a39c-53b76b84d258.png">
 
-## Schetsen
+## Ontwerpen
 
 <img width="600" alt="Scherm­afbeelding 2022-12-15 om 16 52 22" src="https://user-images.githubusercontent.com/45170095/207906519-e78e469f-edc1-41b1-99f8-a3a4165260cc.png">
 
@@ -44,4 +44,8 @@ Zie hieronder een stukje code die het gewenste effect realiseert:
 ```
 
 Deze bovenstaande code zorgt ervoor dat als de detailpagina word ingeladen de afbeelding automatisch word geanimeerd naar de props die ik heb meegegeven. Dit omdat ik van de omliggende div en de afbeelding een `motion` element heb gemaakt, dit is een element vanuit framer motion waarop allerlei verschillende props kunnen worden toegevoegd om elementen te animeren zoals in bovenstaand voorbeeld.
+
+## Intergereren
+
+Voor het integreren van dit project heb ik het simpel gehouden, zoals in voorgaande sprints door Vercel te gebruiken. Het waren wederom 3 klicks en mijn website stond online en is te bezoeken op: [](https://back-to-static-creative-coding-delta.vercel.app/). 
 
