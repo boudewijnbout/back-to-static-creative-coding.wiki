@@ -20,3 +20,26 @@ Zie hieronder een aantal screenshots van websites die mij inspireerde bij het ma
 
 <img width="600" alt="Scherm­afbeelding 2022-12-15 om 16 55 22" src="https://user-images.githubusercontent.com/45170095/207907119-e9997048-2324-4fd3-82c0-889ef4b74f7e.png">
 
+## Bouwen
+
+Ik begon met de bouwfase binnen deze applicatie door een vite gebaseerde react app op te zetten. Vervolgens maakte ik in react twee verschillende pagina's: de eerste was een homepagina met een kleine foto in het midden en de tweede was een detailpagina waarop de foto volledige breedte had en er meer content op de pagina zou staan. Toen ik eenmaal een statische opzet had gemaakt met react werd het tijd om framer motion te installeren en te gaan beginnen met het animeren van mijn applicatie. Ik gebruikte framer motion om eigenlijk een soort page transition te bouwen die het deed lijken alsof je op dezelfde pagina bleef, maar eigenlijk kwam je op een compleet andere pagina terecht zonder dat je dat als bezoeker doorhad. Dit effect maakte ik door de afbeelding op de homepagina rustig te animeren naar de styling die de afbeelding op de andere pagina ook zou gaan hebben. Door dit een vloeiend te maken met een animatie zorgde dit voor het gewenste effect.
+
+Zie hieronder een stukje code die het gewenste effect realiseert:
+
+```html 
+
+<section>
+	<motion.div
+		animate={{ transition: transition }}
+		className="image-wrapper">
+
+		<motion.img
+			initial={{ y: "50%" }}
+			animate={{ width: "100%", transition: transition, y: 0 }}
+			src={CMDImage}
+			alt=""
+		/>
+	</motion.div>
+</section>
+```
+
