@@ -49,3 +49,6 @@ Deze bovenstaande code zorgt ervoor dat als de detailpagina word ingeladen de af
 
 Voor het integreren van dit project heb ik het simpel gehouden, zoals in voorgaande sprints door Vercel te gebruiken. Het waren wederom 3 klicks en mijn website stond online en is te bezoeken op: [Live website](https://back-to-static-creative-coding-delta.vercel.app/). 
 
+## Testen
+
+Het testen van dit project ging voor het grootste gedeelte lokaal tijdens het bouwen en integreren, denk hierbij aan code checken en debuggen. Ook heb ik op vrijdag met de eerste jaars studenten getest op bruikbaarheid en interactie. Dit heb ik gedaan door de studenten zelf naar mijn website te laten gaan en mijn interactie te proberen, hierna heb ik de eerstejaars issues op mijn GitHub repository laten inschieten (als zij deze hadden).
