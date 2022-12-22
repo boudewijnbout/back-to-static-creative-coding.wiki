@@ -12,3 +12,9 @@ Zie hieronder een aantal screenshots van websites die mij inspireerde bij het ma
 
 ## ✍🏼 Ontwerpen
 
+<img width="600" alt="Scherm­afbeelding 2022-12-22 om 14 10 22" src="https://user-images.githubusercontent.com/45170095/209141381-f91728f2-8f2e-406c-9765-4a5e288a0519.png">
+
+<img width="600" alt="Scherm­afbeelding 2022-12-22 om 14 11 11" src="https://user-images.githubusercontent.com/45170095/209141482-3bdcb8da-e547-42e8-bf99-fa5487b23f57.png">
+
+<img width="600" alt="Scherm­afbeelding 2022-12-22 om 14 11 52" src="https://user-images.githubusercontent.com/45170095/209141604-269a5c75-de3b-49f5-818d-b8e05f58f364.png">
+
