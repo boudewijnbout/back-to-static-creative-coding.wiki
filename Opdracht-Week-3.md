@@ -12,59 +12,43 @@ Ik begon aan deze opdracht door de opdracht zoals altijd goed door te lezen, zod
 
 ## 🖥️ Bouwen
 
-Ik begon met de bouwfase door een leeg HTML, CSS en JavaScript bestand aan te maken waarin ik kon gaan werken. Vervolgens begon ik met het maken van de homepagina door een grid te maken en het grid zo in te delen dat de tekst links kwam te staan en de foto rechts. Hierna begon ik met het maken van de geanimeerde knop die later het navigatiemenu van onder naar boven zou laten animeren als er op deze knop gedrukt zou worden. Ik voegde aan de button nog een 'pulse' animatie toe, zodat het duidelijker zou zijn dat je als gebruiker op deze knop kon klikken.
+Ik begon met de bouwfase door een leeg HTML, CSS en JavaScript bestand aan te maken waarin ik kon gaan werken. Vervolgens begon ik met het bouwen van een simpele pagina waarop alle linkjes horizontaal zouden komen te staan. Toen ik deze pagina klaar had begon ik met het maken van de cursor, dit is eigenlijk gewoon een `div` die met JavaScript word getransformeerd als de gebruiker zijn muis verplaatst over het scherm. Tot slot zorgde ik ervoor dat de cursor groter werd als de link werd `gehovered` en dat de tekst waar de cursor over heen ging van kleur veranderde.
 
-Zie hieronder een stukje code dat zorgde voor de 'pulse' animatie:
-
-```css
-@keyframes pulse-green {
-    0% {
-        transform: translateX(-50%) scale(0.95);
-        box-shadow: 0 0 0 0 rgba(51, 217, 178, 0.7);
-    }
-
-    70% {
-        transform: translateX(-50%)scale(1);
-        box-shadow: 0 0 0 10px rgba(51, 217, 178, 0);
-    }
-
-    100% {
-        transform: translateX(-50%) scale(0.95);
-        box-shadow: 0 0 0 0 rgba(51, 217, 178, 0);
-    }
-}
-```
-
-Nadat ik de geanimeerde button had afgemaakt begon ik met het bouwen van het navigatie menu dat van onder in de pagina naar de helft van het scherm zou worden geanimeerd. Eigenlijk was dit menu niet meer dan een `nav` element en een aantal afbeeldingen met linkjes, het was meer de animatie die het menu echt tot leven deed wekken. Toen ik eenmaal de HTML en CSS van het navigatie menu had afgerond begon ik met het animeren van het menu d.m.v `data` tags in HTML, deze data tags ging ik vervolgens met JavaScript toevoegen en verwijderen op de `body` van de applicatie. Tot slot schreef ik in CSS een slimme selector die keek of de body de data tag had en als dat zo was stylde deze selector het navigatiemenu.
-
-Zie hieronder een stukje code dat het navigatie menu toont / verbergt a.d.v de data tag:
+Zie hieronder een stukje code dat de functionaliteit van de cursor omvat:
 
 ```js
-const toggleNav = () => {
-        document.body.dataset.nav =
-	document.body.dataset.nav === "true" ? "false" : "true";
-};
-```
+(function () {
+	const link = document.querySelectorAll("nav > a");
+	const cursor = document.querySelector(".cursor");
 
-Zie hieronder de slimme CSS selector die het navigatie menu styling geeft:
+	const animateit = function (e) {
+		const span = this.querySelector("span");
+		const { offsetX: x, offsetY: y } = e,
+			{ offsetWidth: width, offsetHeight: height } = this,
+			move = 25,
+			xMove = (x / width) * (move * 2) - move,
+			yMove = (y / height) * (move * 2) - move;
 
-```css
-body[data-nav="true"] > main {
-    transform: translateY(-50%);
-}
+		span.style.transform = `translate(${xMove}px, ${yMove}px)`;
 
-body[data-nav="true"] nav div {
-    transform: translateY(0%) scale(1);
-}
+		if (e.type === "mouseleave") span.style.transform = "";
+	};
 
-body[data-nav="true"] > button {
-    animation: none;
-}
+	const editCursor = (e) => {
+		const { clientX: x, clientY: y } = e;
+		cursor.style.left = x + "px";
+		cursor.style.top = y + "px";
+	};
+
+	link.forEach((b) => b.addEventListener("mousemove", animateit));
+	link.forEach((b) => b.addEventListener("mouseleave", animateit));
+	window.addEventListener("mousemove", editCursor);
+})();
 ```
 
 ## 📤 Integreren
 
-Voor het integreren van dit project heb ik het simpel gehouden, ditmaal gebruikte ik GitHub pages, omdat mijn week 1 opdracht al op vercel stond. Het waren wederom 3 klicks en mijn website stond online en is te bezoeken op: [Live website](https://boudewijnbout.github.io/back-to-static-creative-coding/).
+Het integreren van mijn week 3 opdracht bleek nogal gecompliceerd en heb ik daarom niet kunnen voltooien. Dit kwam omdat ik vercel al had gebruikt voor mijn week 1 opdracht, github pages al had gebruikt voor mijn week 2 opdracht en dus geen andere opties meer had voor mijn week 3 opdracht, ik wou namelijk niet dat al mijn opdrachten op hele andere plekken zouden staan.
 
 ## 🙋🏼‍♂️ Testen
 
